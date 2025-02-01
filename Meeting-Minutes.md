@@ -18,9 +18,9 @@
      - The team will be divided into four development teams of 6-7 members, each responsible for a major feature.
      - The final tech stack will be decided in the next meeting after additional research and discussion.
   - Next steps:
-     ✅ Assign developers to each team based on expertise.
-     ✅ Finalize and document the chosen tech stack for frontend and backend.
-     ✅ Begin setting up the GitHub repository and creating issues for project tracking.
+     - Assign developers to each team based on expertise.
+     - Finalize and document the chosen tech stack for frontend and backend.
+     - Begin setting up the GitHub repository and creating issues for project tracking.
 
 _Keep updating this page with meeting minutes._
 
