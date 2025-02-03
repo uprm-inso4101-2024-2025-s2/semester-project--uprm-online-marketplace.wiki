@@ -14,5 +14,6 @@ The UPRM Marketplace is an online platform where students and faculty can buy, s
 - [[Task Management Process]]
 - [[Meeting Minutes]]
 - [[Feature List & Progress]]
+- [[Team Meeting Minutes Template]]
 
 _This Wiki will be updated throughout the project._
