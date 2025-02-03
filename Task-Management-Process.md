@@ -31,3 +31,4 @@
 - [[Roles & Responsibilities]]
 - [[Meeting Minutes]]
 - [[Feature List & Progress]]
+- [[Team Meeting Minutes Template]]
