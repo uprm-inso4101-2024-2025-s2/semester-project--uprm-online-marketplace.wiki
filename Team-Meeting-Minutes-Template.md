@@ -55,3 +55,9 @@ This page provides a structured template for all team leaders to document their 
 
 ### **🖊️ Submitted by:** [Team Leader Name]  
 *After the meeting, send this to the manager so that they can keep track of the work*
+## 📌 Important Links
+- [[Project Overview]]
+- [[Roles & Responsibilities]]
+- [[Meeting Minutes]]
+- [[Feature List & Progress]]
+- [[Task Management Process]]
