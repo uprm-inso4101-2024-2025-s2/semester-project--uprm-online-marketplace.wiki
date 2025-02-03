@@ -13,3 +13,4 @@
 - [[Project Overview]]
 - [[Task Management Process]]
 - [[Meeting Minutes]]
+- [[Team Meeting Minutes Template]]
