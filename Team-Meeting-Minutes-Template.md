@@ -40,15 +40,6 @@ This page provides a structured template for all team leaders to document their 
 
 ---
 
-## ✅ **Action Items & Assigned Responsibilities**
-| **Task** | **Assigned To** | **Due Date** | **Status** |
-|----------|---------------|------------|----------|
-| Task 1 | [Member Name] | [YYYY-MM-DD] | ⏳ In Progress |
-| Task 2 | [Member Name] | [YYYY-MM-DD] | ✅ Completed |
-| Task 3 | [Member Name] | [YYYY-MM-DD] | ❌ Blocked |
-
----
-
 ## 🚀 **Next Meeting Schedule**
 - **📅 Date:** [YYYY-MM-DD]  
 - **🕒 Time:** [Time]  
@@ -63,4 +54,4 @@ This page provides a structured template for all team leaders to document their 
 ---
 
 ### **🖊️ Submitted by:** [Team Leader Name]  
-*(Make sure to upload this document to GitHub Wiki or the shared document storage.)*
+*After the meeting, send this to the manager so that they can keep track of the work*
