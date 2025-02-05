@@ -1,4 +1,4 @@
-# 📄 Team X - Milestone 1 Documentation
+# 📄 Team X - Milestone X Documentation
 
 **📅 Date:** [Insert Date]
 
