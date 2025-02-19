@@ -9,11 +9,5 @@ The UPRM Marketplace is an online platform where students and faculty can buy, s
 - **Team Leads:** @username3, @username4, @username5
 - **Developers:** @username6, @username7, @username8, etc.
 
-## 📌 Important Links
-- [[Roles & Responsibilities]]
-- [[Task Management Process]]
-- [[Meeting Minutes]]
-- [[Feature List & Progress]]
-- [[Team Meeting Minutes Template]]
 
 _This Wiki will be updated throughout the project._
