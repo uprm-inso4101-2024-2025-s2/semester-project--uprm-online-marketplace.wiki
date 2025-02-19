@@ -26,9 +26,4 @@
 
 ### Assigned Developer(s):
 @username1 @username2
-## 📌 Important Links
-- [[Project Overview]]
-- [[Roles & Responsibilities]]
-- [[Meeting Minutes]]
-- [[Feature List & Progress]]
-- [[Task Management Process]]
+
