@@ -37,7 +37,3 @@
      - Make sure the UI designs are consistent.
      - Begin to work on the domain of the project.
 
-## 📌 Important Links
-- [[Project Overview]]
-- [[Task Management Process]]
-- [[Feature List & Progress]]
