@@ -17,8 +17,3 @@
 - Implement assigned tasks and resolve issues.
 - Attend all meetings and provide progress updates.
 
-## 📌 Important Links
-- [[Project Overview]]
-- [[Task Management Process]]
-- [[Meeting Minutes]]
-- [[Team Meeting Minutes Template]]
