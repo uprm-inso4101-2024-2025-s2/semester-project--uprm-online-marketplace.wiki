@@ -37,3 +37,19 @@
      - Make sure the UI designs are consistent.
      - Begin to work on the domain of the project.
 
+### **Week 3 Meeting Summary (February 14, 2025)**
+
+#### **Summary of Discussion:**
+- Each team leader presented a recap of their team's achievements.
+- Concerns were raised about whether the number of closed issues was sufficient. The requirement was to close at least three issues this week.
+- Team leaders clarified the total number of issues that need to be closed.
+
+#### **Decisions Made:**
+- Developers within teams were assigned specific roles: **Front-end, Back-end, and Documentation**.
+- Team leaders for **Back-end** and **Front-end** were selected.
+- With clearer requirements, the **tech stack was updated to Flutter and Firebase**.
+
+#### **Next Steps:**
+- Consolidate documentation of each component using **workflow diagrams**.
+- Design the **UI for listings and other features**.
+- Work on the **Milestone Proposal and Video Presentation**.
