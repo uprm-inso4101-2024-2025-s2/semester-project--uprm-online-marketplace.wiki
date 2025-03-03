@@ -26,7 +26,7 @@ semester-project--uprm-online-marketplace/	# [project root]
 └── pubspec.yaml              # [flutter project file]
 ```
 
-Next is the description of relevant directories and files in the project structure. These will be divided between *Development files* (developers will be working directly with these) and *Configuration files* (developers should not touch these files unless stricly necessary, such as fixing or updating a configuration).
+Next is the description of relevant directories and files in the project structure. These will be divided between *Development files* (developers will be working directly with these) and *Configuration files* (developers should not touch these files unless strictly necessary, such as fixing or updating a configuration).
 
 ## Development files
 
