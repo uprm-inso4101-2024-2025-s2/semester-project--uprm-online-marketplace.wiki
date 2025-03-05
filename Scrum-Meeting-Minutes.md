@@ -62,8 +62,9 @@
 - Send form to clarify each person role inside of team
 
 ### **Week 4 Meeting Summary (February 28, 2025)**
-
 - No in-person reunion because of job fair
 
 ### **Week 5 Meeting Summary (March 8, 2025)**
 #### **Summary of Discussion:**
+#### **Decisions Made:**
+#### **Next Steps :**
