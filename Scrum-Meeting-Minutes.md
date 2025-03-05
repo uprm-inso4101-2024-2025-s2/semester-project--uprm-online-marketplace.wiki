@@ -37,19 +37,33 @@
      - Make sure the UI designs are consistent.
      - Begin to work on the domain of the project.
 
-### **Week 3 Meeting Summary (February 14, 2025)**
+### **Week 3 Meeting Summary (February 21, 2025)**
 
 #### **Summary of Discussion:**
-- Each team leader presented a recap of their team's achievements.
-- Concerns were raised about whether the number of closed issues was sufficient. The requirement was to close at least three issues this week.
-- Team leaders clarified the total number of issues that need to be closed.
+- Discussed with the help of the TA the Milestone Proposal and Log Book Format.
+- Discussed progress made with flowchart created using Specification and requirements
+- Notified that Proyect metrics were created
+- Clarified that we are feature oriented each team has front-end, back-end and integrate
 
 #### **Decisions Made:**
-- Developers within teams were assigned specific roles: **Front-end, Back-end, and Documentation**.
-- Team leaders for **Back-end** and **Front-end** were selected.
-- With clearer requirements, the **tech stack was updated to Flutter and Firebase**.
+- use google docs instead of word for documentation for faster connection between teammates.
+- Each tam is going to creating a functional page with the core functionalities
+- Established how we are going to create all the branches and them join them 
+- Clarify we are taking bottom up approach
 
-#### **Next Steps:**
-- Consolidate documentation of each component using **workflow diagrams**.
-- Design the **UI for listings and other features**.
-- Work on the **Milestone Proposal and Video Presentation**.
+#### **Next Steps :**
+- get team leader to join all flowcharts
+- Team one Create login page with crud operations and correct ui.
+- Team two will create main page and create can make CRUD operations for housing listings. 
+- Team three will be in - charge of chat and notifications making sure to use libraries for faster development.
+- Team four will create the router for the page and the implement the ui in html css
+- Each team Creates Branch of main page and joins there features and firebase
+- Every person will download flutter
+- Send form to clarify each person role inside of team
+
+### **Week 4 Meeting Summary (February 28, 2025)**
+
+- No in-person reunion because of job fair
+
+### **Week 5 Meeting Summary (March 8, 2025)**
+#### **Summary of Discussion:**
