@@ -6,4 +6,4 @@ Table of content
 
 [Merging Branches](Merging-Branches)
 
-
+[Solving Coflicts when Merging](Solving-Conflicts)
